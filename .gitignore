@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+.npm/
+*.log
+
+# Prisma
+packages/database/node_modules/
+packages/database/prisma/dev.db
+packages/database/prisma/dev.db-journal
+
+# Next.js
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS
+.DS_Store
+Thumbs.db
